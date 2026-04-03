@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+static/*.wav
+local_test_groq_tts_response.wav
+.venv/
+venv/
+env/
+.directory
